@@ -1,0 +1,8 @@
+.gradle/
+build/
+.idea/
+local.properties
+*.iml
+.DS_Store
+/gradle/gradle-wrapper.jar
+/gradle/gradle-wrapper.properties
